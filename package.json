@@ -1,0 +1,29 @@
+{
+  "name": "awesome-piracy",
+  "version": "1.0.0",
+  "description": "A curated list of awesome warez and piracy links",
+  "scripts": {
+    "lint:markdown": "markdownlint-cli2 \"**/*.md\" \"!node_modules\"",
+    "lint:markdown:fix": "markdownlint-cli2 --fix \"**/*.md\" \"!node_modules\"",
+    "lint:links": "markdown-link-check readme.md",
+    "lint": "npm run lint:markdown",
+    "test": "npm run lint && shellcheck create-bookmarks.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coolrey3/awesome-resources.git"
+  },
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "piracy",
+    "torrents",
+    "streaming"
+  ],
+  "author": "",
+  "license": "CC0-1.0",
+  "devDependencies": {
+    "markdownlint-cli2": "^0.13.0",
+    "markdown-link-check": "^3.12.1"
+  }
+}
