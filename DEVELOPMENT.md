@@ -5,8 +5,11 @@ This document explains how to set up the development environment and maintain th
 ## Quick Start
 
 ```bash
-# Install dependencies
+# Install dependencies (creates package-lock.json if missing)
 npm install
+
+# For CI or clean installs (uses existing package-lock.json)
+npm ci
 
 # Run all checks
 npm test
@@ -26,14 +29,20 @@ npm run lint:links
 ```
 awesome-resources/
 ├── .github/
-│   └── workflows/
-│       └── ci.yml           # CI/CD pipeline
+│   ├── workflows/
+│   │   └── ci.yml           # CI/CD pipeline
+│   ├── ISSUE_TEMPLATE/      # Issue templates
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── dependabot.yml       # Automated dependency updates
 ├── readme.md                # Main content (Awesome List)
 ├── contributing.md          # Contribution guidelines
 ├── code-of-conduct.md       # Code of conduct
+├── SECURITY.md              # Security policy
 ├── create-bookmarks.sh      # Script to generate HTML bookmarks
 ├── package.json             # Node.js project config & scripts
+├── package-lock.json        # Dependency lock file (DO NOT EDIT MANUALLY)
 ├── .markdownlint.json       # Markdown linting rules
+├── .editorconfig            # Editor configuration
 └── .gitignore               # Git ignore patterns
 ```
 
