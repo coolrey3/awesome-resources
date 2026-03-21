@@ -1,4 +1,4 @@
-# Awesome Piracy [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Piracy [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![CI](https://github.com/coolrey3/awesome-resources/actions/workflows/ci.yml/badge.svg)](https://github.com/coolrey3/awesome-resources/actions/workflows/ci.yml)
 
 > A curated list of arrrrrrrrr!
 
